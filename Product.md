@@ -12,7 +12,7 @@
     Method: POST
 	Body: {
             name       : String, // require
-            avatar     : String, // require
+            image      : File, // require
             price      : Number, // require
             category   : String, 
             type       : String, 
