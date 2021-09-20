@@ -1,7 +1,7 @@
 ### db:
      name       : String,
      email      : String,
-     password   : Number,
+     password   : String,
 
      
 **url: https://pilllomart.herokuapp.com/api**
@@ -12,7 +12,7 @@
 	Body: {
             name       : String, // require
             email      : String, // require
-            password   : Number, // require
+            password   : String, // require
         }
 ### 2. Get list user
     Route: url/user/s
