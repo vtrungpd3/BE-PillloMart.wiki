@@ -3,5 +3,5 @@
     Method: POST
 	Body: {
             email      : String, // require
-            password   : Number, // require
+            password   : String, // require
         }
