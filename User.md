@@ -4,7 +4,7 @@
      password   : String,
 
      
-**url: https://pilllomart.herokuapp.com/api**
+**url: https://polllimart-keb33.ondigitalocean.app/**
 
 ### 1. Create a user
     Route: url/user
