@@ -22,7 +22,7 @@
         email      : String,
     }
 ### 3. Get user detail
-    Route: url/user/:_id
+    Route: url/user
     Method: GET 
 ### 4. Update user by id
     Route: url/user/:_id
