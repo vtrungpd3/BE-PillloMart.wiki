@@ -21,11 +21,11 @@
         name       : String,
         email      : String,
     }
-### 3. Get user detail
+### 3. Get Detail User
     Route: url/user
     Method: GET 
 ### 4. Update user by id
-    Route: url/user/:_id
+    Route: url/user
     Method: PUT
         Body: {
             name       : String,
