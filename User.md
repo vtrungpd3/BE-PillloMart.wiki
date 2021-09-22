@@ -23,7 +23,10 @@
     }
 ### 3. Get Detail User
     Route: url/user
-    Method: GET 
+    Method: GET
+    Header: {
+       Authorization: _token
+    }
 ### 4. Update user by id
     Route: url/user
     Method: PUT
