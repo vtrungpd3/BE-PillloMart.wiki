@@ -2,12 +2,11 @@
      userId   : String,
      quantity : Number,
      amount   : Number,
-     type     : String, // default: "cart",  Enum: ['cart', 'order']
+     cartItemId : Array,
      
 
 ### db CartItems:
      productId : String,
-     cartId    : String,
      amount    : Number,
      quantity  : Number,
 
@@ -21,11 +20,12 @@
             productId: String, // require
             quantity: Number, // require,  default: 1
         }
+
 ### 2. Get list cart
     Route: url/cart/s
     Method: GET
    
-### 3. Get cart detail (chưa xong)
+### 3. Get cart detail
     Route: url/cart/:_id
     Method: GET 
 
