@@ -16,7 +16,7 @@
     Method: POST
   
 
-### 3. Update addressby id
+### 3. Update address by id
     Route: url/address
     Method: PUT
         Body: {
@@ -25,6 +25,15 @@
             phone      : String, 
             address    : String,
         }
+
+### 4. Update default address
+    Route: url/address/default
+    Method: POST
+        Body: {
+            id         : String, // require
+        }
+
+
 ### 5. Delete product
     Route: url/product
     Method: DELETE
