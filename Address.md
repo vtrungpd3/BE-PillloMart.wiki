@@ -34,8 +34,8 @@
         }
 
 
-### 5. Delete product
-    Route: url/product
+### 5. Delete address
+    Route: url/address
     Method: DELETE
     Body: {
         id  : String, // require
