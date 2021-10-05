@@ -23,19 +23,20 @@
 
 ### 2. Get list cart
     Route: url/cart/s
-    Method: GET
+    Method: POST
+        Body: {
+            cartItemId: Array,
+        }
    
-### 3. Get cart detail
-    Route: url/cart/:_id
-    Method: GET 
 
-### 4. Update cart by id
+
+### 3. Update cart by id
     Route: url/cart/:_id
     Method: PUT
         Body: {
             quantity: Number,
         }
 
-### 5. Delete cart
+### 4. Delete cart
     Route: url/cart/:_id
     Method: DELETE
